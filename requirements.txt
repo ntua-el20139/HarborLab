@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+tesserocr
+pytesseract
+pdf2image
+Pillow
+PyPDF2
+opencv-python-headless
+numpy
+docling
+ibm_watsonx_ai
+python-multipart
+python-docx
+streamlit
